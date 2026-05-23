@@ -3,6 +3,14 @@ build:
   cmake: .
 blobs:
   # libbluetooth
+  - path: gecko/protocol/bluetooth/bgstack/ll/lib/libbluetooth_controller_efr32xg12_gcc_release.a
+    sha256: 7cbf6042734dc62c070cf79f3e144d63340cf56a873eb96f590d99e234ec87be
+    type: lib
+    version: '4.2.4'
+    license-path: zephyr/blobs/license/MSLA.txt
+    url: https://github.com/SiliconLabs/gecko_sdk/raw/v4.2.4/protocol/bluetooth/bgstack/ll/lib/libbluetooth_controller_efr32xg12_gcc_release.a
+    description: "Binary libraries supporting EFR32 RF subsystems"
+    doc-url: https://github.com/SiliconLabs/gecko_sdk
   - path: gecko/protocol/bluetooth/bgstack/ll/lib/libbluetooth_controller_efr32xg22_gcc_release.a
     sha256: d3430c1826a28a3812449f9960efa9aec9d8845040a00e68c649463361abdce5
     type: lib
@@ -29,6 +37,14 @@ blobs:
     doc-url: https://github.com/SiliconLabs/gecko_sdk
 
   # libbgcommon
+  - path: gecko/protocol/bluetooth/bgcommon/lib/libbgcommon_efr32xg12_gcc_release.a
+    sha256: 9fe6fbc113d441f7b4cd8620fed2b49b60a06e926d072b629eee6ad28aff8b28
+    type: lib
+    version: '4.2.4'
+    license-path: zephyr/blobs/license/MSLA.txt
+    url: https://github.com/SiliconLabs/gecko_sdk/raw/v4.2.4/protocol/bluetooth/bgcommon/lib/libbgcommon_efr32xg12_gcc_release.a
+    description: "Binary libraries supporting EFR32 RF subsystems"
+    doc-url: https://github.com/SiliconLabs/gecko_sdk
   - path: gecko/protocol/bluetooth/bgcommon/lib/libbgcommon_efr32xg22_gcc_release.a
     sha256: c3482d0d1e5df102f4c97bcd233f47af7657091093eb10f1cdc2971c97fc4013
     type: lib

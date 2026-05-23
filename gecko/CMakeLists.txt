@@ -48,6 +48,11 @@ if(${CONFIG_SOC_GECKO_HAS_RADIO})
     zephyr_sources(util/third_party/crypto/sl_component/sl_protocol_crypto/src/sli_protocol_crypto_crypto.c)
     zephyr_sources(util/third_party/crypto/sl_component/sl_protocol_crypto/src/sli_radioaes_management.c)
     zephyr_sources(util/third_party/crypto/sl_component/sl_protocol_crypto/src/sli_protocol_crypto_radioaes.c)
+    if(${CONFIG_SOC_FAMILY_SILABS_S1})
+      zephyr_sources(
+        platform/security/sl_component/sl_psa_driver/src/crypto_management.c
+        )
+    endif()
 
     # prebuilt libs
     add_prebuilt_library(liblinklayer gecko/protocol/bluetooth/bgstack/ll/lib/libbluetooth_controller_efr32xg${GECKO_SERIES_NUMBER}_gcc_release.a)
@@ -101,6 +106,7 @@ zephyr_include_directories(
   service/sleeptimer/inc
   service/sleeptimer/src
   util/third_party/crypto/sl_component/sl_protocol_crypto/src
+  platform/security/sl_component/sl_psa_driver/inc
   ${BOARD_DIR}
   )
 
